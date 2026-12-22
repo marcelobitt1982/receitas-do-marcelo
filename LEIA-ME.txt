@@ -1,0 +1,5 @@
+Receitas do Marcelo - versao moderna
+
+Para abrir: abra o arquivo index.html no navegador.
+Para publicar: envie o index.html junto com a pasta assets, mantendo os dois lado a lado.
+Nao renomeie a pasta assets, senao as fotos nao aparecem.
